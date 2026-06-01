@@ -1,0 +1,8 @@
+.tpl_banner {
+    cursor: pointer;
+    transition: box-shadow 0.2s ease;
+
+    &--active {
+        box-shadow: 0 0 0 2px var(--o-color-1, #714b67);
+    }
+}

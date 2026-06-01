@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_tpl_root"
+        name="Template"
+        sequence="90"
+        groups="tpl_base.group_tpl_user"/>
+</odoo>

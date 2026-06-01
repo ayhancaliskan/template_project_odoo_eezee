@@ -1,0 +1,2 @@
+# Python dependencies for custom modules (none yet).
+# Add third-party packages here; odoo.sh installs them at build time.
